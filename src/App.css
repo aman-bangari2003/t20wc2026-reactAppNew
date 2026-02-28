@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 15px;
+  margin: 10px auto;
+  width: 250px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: gold;
+  transform: scale(1.05);
+}
+
+.stats {
+  background: white;
+  color: black;
+  padding: 20px;
+  width: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.main-header {
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.main-header h1 {
+  margin: 0;
+}
+
+.header-icon {
+  height: 60px;
+  width: auto;
+}
+
+.team-flag {
+  width: 24px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.team-text-flag {
+  font-size: 1.2rem;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Homepage Layout */
+.homepage-layout {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.central-logo-container {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, rgba(15, 23, 42, 1) 40%, rgba(15, 23, 42, 0) 100%);
+  border-radius: 50%;
+  padding: 30px;
+}
+
+.central-logo {
+  width: 150px;
+  height: 150px;
+  animation: pulse 3s infinite;
+  object-fit: contain;
+  border-radius: 50%;
+  /* if it's a square image give it a nice round border */
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.continents-wrapper {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Positioning continents to surround the logo */
+.continent-card {
+  position: absolute;
+  width: 150px;
+  z-index: 5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, background 0.3s ease;
+  margin: 0;
+  transform: translate(-50%, -50%);
+}
+
+.continent-card:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: #fbbf24;
+  color: #0f172a;
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.4);
+}
+
+/* Absolute positioning to create a circle */
+.card-0 {
+  /* Asia */
+  top: 10%;
+  left: 50%;
+}
+
+.card-1 {
+  /* Europe */
+  top: 35%;
+  left: 90%;
+}
+
+.card-2 {
+  /* Africa */
+  top: 80%;
+  left: 75%;
+}
+
+.card-3 {
+  /* Oceania */
+  top: 80%;
+  left: 25%;
+}
+
+.card-4 {
+  /* North America */
+  top: 35%;
+  left: 10%;
+}
